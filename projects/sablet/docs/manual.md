@@ -3,7 +3,6 @@
 > *An anonymous reading room curated by a silent black cat.*
 
 - **Reading Room**: [sablet.土块.art](https://sablet.xn--udsye.art/)
-- **Project**: [github.com/GallantTarry/sablet](https://github.com/GallantTarry/sablet)
 - **Author**: TuKuai
 - **License**: [Apache License 2.0](https://www.apache.org/licenses/LICENSE-2.0)
 
